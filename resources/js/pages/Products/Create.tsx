@@ -74,7 +74,7 @@ export default function Index() {
                             }
                         ></Textarea>
                     </div>
-                    <Button type="submit">Add Product</Button>
+                    <Button disabled={processing} type="submit">Add Product</Button>
                 </form>
             </div>
         </AppLayout>
